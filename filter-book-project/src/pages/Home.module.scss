@@ -1,0 +1,54 @@
+.background{
+    background-color: #F7F7F8;
+    
+}
+
+.main-sections{
+    max-width: 1440px;
+    margin: auto;
+    margin-top: 40px;
+    display: flex;
+    gap: 40px;
+
+    .card-list{
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+
+        .card-list-search{
+            display: flex;
+            align-items: center;
+            gap: 30px;
+
+            input{
+            width: 657px;
+            height: 48px;
+            border-radius: 8px;
+            border: 1px solid #EAEBED;
+            background-color: #FFFFFF;
+
+            &::placeholder{
+                font: 400 14px Inter;
+                color: #ACADB9;
+                padding-left: 11px;
+            }
+        }
+
+        button{
+            width: 83px;
+            height: 32px;
+            background-color: #5E96FC;
+            border-radius: 8px;
+            font: 500 14px Inter;
+            color: #FFFFFF;
+        }
+        }
+        
+    }
+}
+
+.card-list-blocks{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}

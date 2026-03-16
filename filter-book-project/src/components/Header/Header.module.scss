@@ -1,0 +1,29 @@
+.background{
+    background-color: #FFFFFF;
+}
+
+.container{
+    max-width: 1440px;
+    padding-top: 24px;
+    padding-bottom: 24px;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+
+    .nav{
+        display: flex;
+        gap: 60px;
+        align-items: center;
+
+        .selected{
+            font: 500 16px Inter;
+            color: #5E96FC;
+        }
+
+        p{
+            font: 400 16px Inter;
+            color: #232134;
+        }
+    }
+
+}
