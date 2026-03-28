@@ -20,6 +20,13 @@ function Home() {
                     <div className={style['card-list-blocks']}>
                     {vacansies.map((el) => <Card id={el.id} title={el.title} salary={el.salary} schedule={el.schedule} location={el.location} responsibilities={el.responsibilities} requirements={el.requirements} conditions={el.conditions} />)}
                     </div>
+                    <div className={style['pagination-container']}>
+                        <button>&#60;</button>
+                        <button>1</button>
+                        <button>2</button>
+                        <button>3</button>
+                        <button>&gt;</button>
+                    </div>
                 </div>
                 </div>
             </main>

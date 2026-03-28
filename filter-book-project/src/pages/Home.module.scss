@@ -43,6 +43,24 @@
             color: #FFFFFF;
         }
         }
+
+        .pagination-container{
+            display: flex;
+            justify-content: center;
+            margin-top: 40px;
+            gap: 8px;
+
+            button{
+                width: 32px;
+                height: 32px;
+                background-color: #FFFFFF;
+                border: 1px solid #D5D6DC;
+                border-radius: 4px;
+
+                font: 400 16px Roboto;
+                color: #232134;
+            }
+        }
         
     }
 }

@@ -1,0 +1,40 @@
+
+.basket-container{
+    width: max-content;
+    padding-top: 40px;
+    margin: auto;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+
+    .def-compon{
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+        justify-content: center;
+        padding-top: 120px;
+        align-items: center;
+        text-align: center;
+
+        img{
+            width: 240px;
+            height: 230px;
+        }
+
+        p{  margin-top: 40px;
+            font: 700 24px Inter;
+            color: #343A40;
+        }
+
+        button{
+            margin-top: 40px;
+            width: 164px;
+            height: 42px;
+            background-color: #DEECFF;
+
+            font: 600 14px Open Sans;
+            color: #3B7CD3;
+        }
+    }
+}

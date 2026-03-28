@@ -4,9 +4,22 @@ import map from '../../image/mapImgCardList.svg';
 import star from '../../image/starImgCardList.svg';
 
 function Card({id, title, salary, schedule, location, responsibilities, requirements,   conditions}){
+    const addToBasket = () => {
+        const arr = JSON.parse(localStorage.getItem('star')) || [];
+        const obj = {id: id, title: title, salary: salary, schedule: schedule, location: location, responsibilities: responsibilities, requirements: requirements, conditions: conditions };
+        const result = arr.filter((el) => el.title === title && el.id === id)
+        if(!result.length){
+            arr.push(obj);
+        localStorage.setItem('star', JSON.stringify(arr));
+        }
+        
+    }
+
     return(
-        <Link to={`/vacancy/${id}`}>
+
+        
         <div className={style.container}>
+            <Link to={`/vacancy/${id}`}>
             <div className={style.info}>
             <h2>{title}</h2>
             <div className={style['first-level']}>
@@ -20,9 +33,10 @@ function Card({id, title, salary, schedule, location, responsibilities, requirem
                 <p>{location}</p>
             </div>
             </div>
-            <img src={star} className={style.star}/>
+            </Link>
+            <img src={star} className={style.star} onClick={() => addToBasket()}/>
         </div>
-        </Link>
+        
     )
 }
 export default Card;
